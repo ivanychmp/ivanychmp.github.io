@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Иваныч — Иван Иванов | Бизнес, маркетинг, e-commerce и ИИ</title>
-<meta name="description" content="Иваныч — Иван Иванов, маркетолог и предприниматель. Блог о бизнесе и ИИ, кейсы Ozon и Wildberries, собственный биддер, ИИ-агенты и калькулятор цены клика.">
+<title>Иваныч — реклама и ИИ для продавцов Ozon и Wildberries</title>
+<meta name="description" content="Иван Иванов о рекламе на маркетплейсах. Рассчитайте ДРР по выкупам и предельную цену клика. Посмотрите, как я проверяю ставки и автоматизирую отчёты с ИИ.">
 <meta name="author" content="Иванов Иван Анатольевич">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="google-site-verification" content="s1j9wM1aDoa8xT3YwfX5_i-DXmCFnx3YCBzojLrdr3k">
@@ -20,8 +20,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://ivanychmp.github.io/">
-<meta property="og:title" content="Иваныч — Иван Иванов. Бизнес, маркетинг и ИИ">
-<meta property="og:description" content="Как я развиваю продажи на маркетплейсах, создаю ИИ-инструменты и строю своё агентство. Кейсы, разборы и калькуляторы.">
+<meta property="og:title" content="Иваныч — реклама и ИИ для продавцов Ozon и Wildberries">
+<meta property="og:description" content="Иван Иванов о рекламе на маркетплейсах. Рассчитайте ДРР по выкупам и предельную цену клика. Посмотрите, как я проверяю ставки и автоматизирую отчёты с ИИ.">
 <meta property="profile:first_name" content="Иван">
 <meta property="profile:last_name" content="Иванов">
 <meta property="profile:username" content="novecheek">
@@ -32,7 +32,7 @@
   "@id": "https://ivanychmp.github.io/#profile",
   "url": "https://ivanychmp.github.io/",
   "inLanguage": "ru",
-  "name": "Иваныч — Иван Иванов. Бизнес, маркетинг, e-commerce и ИИ",
+  "name": "Иваныч — реклама и ИИ для продавцов Ozon и Wildberries",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://ivanychmp.github.io/#ivan",
@@ -58,7 +58,10 @@
       "Аналитика продаж",
       "Юнит-экономика",
       "Автоматизация работы с отзывами",
-      "Telegram"
+      "Telegram",
+      "Доля рекламных расходов",
+      "Цена клика",
+      "Реклама на маркетплейсах"
     ],
     "sameAs": [
       "https://t.me/novecheek",
@@ -68,15 +71,21 @@
     ],
     "mainEntityOfPage": {
       "@id": "https://ivanychmp.github.io/#profile"
-    }
+    },
+    "subjectOf": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://ivanychmp.github.io/#profile"
+      }
+    ]
   },
   "dateCreated": "2026-12-24T14:26:00+03:00",
-  "dateModified": "2026-12-24T15:53:18+03:00",
+  "dateModified": "2026-12-28",
   "hasPart": [
     {
       "@type": "WebPageElement",
       "@id": "https://ivanychmp.github.io/#ai",
-      "name": "Мои ИИ-проекты",
+      "name": "Как я автоматизирую рекламу с ИИ",
       "inLanguage": "ru",
       "author": {
         "@id": "https://ivanychmp.github.io/#ivan"
@@ -85,7 +94,7 @@
     {
       "@type": "WebPageElement",
       "@id": "https://ivanychmp.github.io/#cases",
-      "name": "Кейсы в e-commerce",
+      "name": "Кейсы на Ozon и Wildberries",
       "inLanguage": "ru",
       "author": {
         "@id": "https://ivanychmp.github.io/#ivan"
@@ -110,6 +119,17 @@
       "@id": "https://ivanychmp.github.io/#ivan"
     },
     "description": "Авторский блог о бизнесе, маркетинге и искусственном интеллекте."
+  },
+  "description": "Иван Иванов о рекламе на маркетплейсах. Рассчитайте ДРР по выкупам и предельную цену клика. Посмотрите, как я проверяю ставки и автоматизирую отчёты с ИИ.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://ivanychmp.github.io/#website",
+    "url": "https://ivanychmp.github.io/",
+    "name": "Иваныч",
+    "inLanguage": "ru",
+    "publisher": {
+      "@id": "https://ivanychmp.github.io/#ivan"
+    }
   }
 }
 </script>
@@ -197,6 +217,15 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 @media(max-width:900px){.row{grid-template-columns:1fr 1.35fr;gap:12px 32px}.facts{gap:16px}.facts dt{font-size:.97rem}.spot{grid-template-columns:.8fr 1.2fr;gap:5%}.fields{align-items:end}}
 @media(max-width:720px){.hero{padding:42px 0 20px}.desktopBlog{display:none}.art{width:85%;max-width:330px}.hero h1 span{font-size:clamp(1.52rem,6.6vw,2.36rem)}.facts{display:block;padding:10px 0 22px}.facts div,.facts div+div{border:0;padding:16px 0;display:grid;grid-template-columns:43% 1fr;align-items:center;gap:12px}.facts div+div{border-top:1px solid var(--line)}.facts dt{font-size:.94rem;grid-column:2;grid-row:1}.facts dd{font-size:clamp(1.48rem,6.6vw,2.5rem);grid-column:1;grid-row:1}.caseHead{flex-direction:column;align-items:flex-start;gap:13px}.spot,.projectList{display:block}.spot{padding:27px 22px 30px;border-radius:17px;margin-top:26px}.spot h3{margin-bottom:20px}.projectList{margin-top:4px}.projectList article+article{border-top:1px solid var(--line)}.lead{font-size:1.07rem}.stat{font-size:2.4rem}.about .motto{margin:-6px 0 22px}#ai{padding-bottom:24px}#cpc{margin-top:40px;padding-top:40px}nav{gap:12px}.facts dt{line-height:1.3}}
 @media(max-width:370px){.wrap{width:calc(100% - 32px)}.logo{font-size:.93rem}nav{font-size:.85rem;gap:10px}.facts dd{font-size:1.33rem}.facts dt{font-size:.91rem}.actions{gap:14px}.actions .textlink{font-size:.95rem}.cta{font-size:.95rem;padding-inline:12px}}
+.guide{display:inline-block;margin-top:22px;color:var(--green);text-decoration-color:var(--green);line-height:1.55}
+.guide:hover,.spot .textlink:hover{color:white;text-decoration-color:white}
+.hero h1 span{max-width:15em;text-wrap:balance}
+.caseHead .textlink{flex-shrink:0}
+.tools form,.tools>div,.fields>*{min-width:0}
+.answer output{text-align:right;overflow-wrap:anywhere;min-width:0}
+#ai .caseHead h2{text-wrap:balance}
+@media(min-width:721px) and (max-width:960px){.hero .actions{gap:15px}.hero .cta{font-size:.92rem;padding:13px 15px}.actions .textlink{font-size:.95rem}}
+@media(max-width:440px){.actions .cta{font-size:.96rem}.actions{gap:14px}.hero h1 span{font-size:clamp(1.48rem,6.45vw,1.8rem)}.foot .links{justify-content:flex-start}}
 </style>
 </head>
 <body id="top">
@@ -207,11 +236,11 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 <main>
 <section class="hero wrap" id="ivan">
 <div>
-<h1>Иваныч <span>Бизнес, маркетинг и&nbsp;ИИ</span></h1>
-<p>Я Иван Иванов, маркетолог и&nbsp;предприниматель. Развиваю продажи на&nbsp;Ozon и&nbsp;Wildberries, создаю ИИ-инструменты для продавцов и&nbsp;строю своё ИИ-агентство.</p>
+<h1>Иваныч <span>Реклама и&nbsp;ИИ для продавцов Ozon и&nbsp;Wildberries</span></h1>
+<p>Я Иван Иванов, маркетолог и&nbsp;предприниматель. Показываю, как считать прибыль после рекламы на&nbsp;маркетплейсах, проверять ставки и&nbsp;автоматизировать отчёты с&nbsp;ИИ.</p>
 <div class="actions">
-<a class="cta" href="https://t.me/itsivanych" rel="me"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2c.9-.3 1.5.2 1.2 1.5l-3.6 16c-.2 1-1 1.1-1.8.6l-6-4.5-3 2.9c-.3.3-.5.4-1 .4l.5-6.2L19 6.7c.5-.4.1-.6-.4-.3L5.3 14.6.7 13.1c-1-.3-1-1 .2-1.5z"/></svg>Читать блог</a>
-<a class="textlink" href="#ai">Мои ИИ-проекты</a>
+<a class="cta" href="#drr">Калькуляторы рекламы <span aria-hidden="true">↓</span></a>
+<a class="textlink" href="#ai">Мои проекты</a>
 </div>
 </div>
 <img class="art" src="parcel.svg" alt="" width="640" height="580" style="height:auto">
@@ -222,22 +251,22 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 <div><dt>В отделе продаж, которым я руководил</dt><dd>4 человека</dd></div>
 </dl>
 <section class="projects wrap" id="ai">
-<div class="caseHead"><h2>Мои ИИ-проекты</h2><a href="https://freelance.tg/user/id1000005534/work/1000000261" class="textlink">Пример автоматизации</a></div>
-<p class="lead">Внедряю собственные ИИ-инструменты, чтобы тратить меньше времени на повторяющиеся задачи. Один из моих проектов начался с простого вопроса. Сколько можно заплатить за клик, чтобы заработать на продаже пары обуви?</p>
+<div class="caseHead"><h2>Как я автоматизирую рекламу с&nbsp;ИИ</h2><a href="https://freelance.tg/user/id1000005534/work/1000000261" class="textlink">Пример автоматизации</a></div>
+<p class="lead">Сколько можно заплатить за клик, чтобы заработать на продаже пары обуви? Сначала я считаю предел для каждой модели, затем проверяю фактические расходы и выкупы по размерам.</p>
 <article class="spot">
-<div><div class="kicker">В разработке</div><h3>Свой биддер для Wildberries</h3></div>
-<div><p>Биддер помогает мне выбрать ставку за клик. При расчёте учитываю маржу товара, конверсию, выкуп и расходы на возвраты. Ставку меняю сам после проверки рекомендации.</p><p>Проверил инструмент на сохранённых данных 24 рекламных кампаний. Он прошёл 107 автоматических тестов.</p>
-<a class="textlink" href="#cpc">Рассчитать цену клика на своём примере</a></div>
+<div><div class="kicker">Контроль расходов</div><h3>Как заметить скачок стоимости заказа</h3></div>
+<div><p>ИИ-агенты помогают мне отслеживать расход на рекламу и стоимость заказа. Когда цифры резко меняются, я проверяю, что произошло в поиске и рекомендациях и есть ли нужные размеры на складе.</p><p>Затем сравниваю цену клика с тем, сколько могу потратить при текущем выкупе. Решение о ставке принимаю сам.</p>
+<a class="textlink" href="cpc/">Проверить предельную цену клика</a></div>
 </article>
 <div class="projectList">
-<article><h3>ИИ-агенты для рекламы</h3><p>Агенты помогают мне отслеживать расходы и стоимость заказа. Если цифры резко меняются, я проверяю, что произошло в поиске и рекомендациях и есть ли товар на складе.</p></article>
+<article><h3>Биддер для Wildberries</h3><p>Разрабатываю инструмент для выбора ставки. Учитываю маржу, конверсию, выкуп и расходы на возвраты. Проверил его на сохранённых данных 24 рекламных кампаний. Он прошёл 107 автоматических тестов.</p></article>
 <article><h3>Работа с отзывами</h3><p>Настроил ИИ для подготовки ответов на отзывы и вопросы покупателей. Если у ботинка натирает задник, агент учитывает модель и суть жалобы. Перед отправкой я проверяю, что ответ относится к этой паре и в нём нет лишних обещаний.</p></article>
 <article><h3>Аналитика и контент</h3><p>С помощью ИИ свожу выгрузки в Excel и Google Таблицах, сопоставляю цены конкурентов и готовлю варианты описаний для карточек. Сверяю расчёты и характеристики с исходными данными.</p></article>
 <article><h3>Собственное ИИ-агентство</h3><p>Проверяю, как агенты справляются с разбором задания, подготовкой результата и проверкой качества. Первый оплаченный заказ уже есть. В блоге рассказываю, что получилось и где пока нужен человек.</p></article>
 </div>
 </section>
 <section class="projects wrap" id="cases">
-<div class="caseHead"><h2>Кейсы в e-commerce</h2><a href="https://freelance.tg/user/id1000005534" rel="me" class="textlink">Портфолио на freelance.tg</a></div>
+<div class="caseHead"><h2>Кейсы на Ozon и Wildberries</h2><a href="https://freelance.tg/user/id1000005534" rel="me" class="textlink">Портфолио на freelance.tg</a></div>
 <article class="row"><div class="stat">В 23,3 раза</div><h3>Рост выручки на&nbsp;Ozon</h3><p>Запускал продажи огнеупорных строительных материалов. Работал с ценами, ассортиментом и рекламой. За время моей работы месячная выручка магазина выросла с 533 тыс. до 12,4 млн ₽.<br><a class="textlink" href="https://freelance.tg/user/id1000005534/work/1000000251">Подробнее о запуске</a></p></article>
 <article class="row"><div class="stat">−46,8%</div><h3>Стоимость заказа из&nbsp;рекламы</h3><p>Пересматривал ставки и распределение бюджета между кампаниями. В одном из проектов стоимость заказа снизилась с 809 до 430 ₽, доля рекламных расходов — с 10,4% до 7,6%.<br><a class="textlink" href="https://freelance.tg/user/id1000005534/work/1000000252">Подробнее о рекламе</a></p></article>
 <article class="row"><div class="stat">1 000+ SKU</div><h3>Два бренда мужской обуви</h3><p>Работал с ценами, продвижением и остатками по размерам. Для 39 моделей обновил контент по 260 товарным позициям. Контент-рейтинг вырос с 82 до 100 баллов.<br><a class="textlink" href="https://freelance.tg/user/id1000005534/work/1000000254">Подробнее о карточках</a></p></article>
@@ -245,11 +274,13 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 <article class="row"><div class="stat">114 тыс.</div><h3>Подписчиков в&nbsp;медиапроекте</h3><p>Развивал собственные проекты в соцсетях. Аудитория самого крупного достигла 114 тысяч подписчиков. В январе 2025 года продал один из своих Telegram-каналов за 150 тысяч рублей.<br><a class="textlink" href="https://freelance.tg/user/id1000005534/work/1000000260">Подробнее о медиапроектах</a></p></article>
 </section>
 <section class="toolbox" id="drr" aria-label="Калькуляторы рекламы">
+<noscript><div class="wrap">Чтобы изменить числа в калькуляторах, включите JavaScript. Формулы и примеры доступны по ссылкам под описанием.</div></noscript>
 <div class="wrap">
 <div class="tools">
 <div><div class="kicker">Калькулятор ДРР</div>
 <h2>Сколько уходит на&nbsp;рекламу?</h2>
-<p>Делю расходы на рекламу на сумму продаж за тот же период и умножаю на 100%. Для одной кампании беру продажи, которые площадка связала с ней. Для всего магазина — все продажи и все расходы на рекламу.</p>
+<p>Доля рекламных расходов (ДРР) показывает, какая часть выручки ушла на рекламу. Для одной кампании беру только связанные с ней продажи. Для магазина — все расходы на рекламу и все продажи за тот же период.</p>
+<a class="textlink guide" href="drr/">Как рассчитать ДРР по выкупам <span aria-hidden="true">→</span></a>
 </div>
 <form onsubmit="return false">
 <div class="fields">
@@ -265,6 +296,7 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 <h2>Сколько можно платить за&nbsp;клик?</h2>
 <p>Допустим, с каждой выкупленной пары можно потратить на рекламу 500 ₽. Из 100 кликов получается 5 заказов, из них выкупают 4. Тогда на 100 кликов есть 2 000 ₽, или 20 ₽ за клик.</p>
 <p>Укажите, сколько готовы потратить на один выкуп после учёта себестоимости, комиссий, логистики, возвратов и желаемой прибыли.</p>
+<a class="textlink guide" href="cpc/">Цена клика с учётом выкупа и прибыли <span aria-hidden="true">→</span></a>
 </div>
 <form onsubmit="return false">
 <label>Допустимые расходы на рекламу за выкуп, ₽<input id="allowance" type="text" inputmode="decimal" maxlength="14" value="500" autocomplete="off"></label>
@@ -282,7 +314,7 @@ output.error{font-size:1rem;letter-spacing:normal;line-height:1.5}
 <div><p>Иваныч — мой псевдоним. Меня зовут Иванов Иван Анатольевич. Я маркетолог, предприниматель и специалист по электронной коммерции. Веду блог о бизнесе, маркетинге и искусственном интеллекте.</p>
 <p>Изучал цифровой маркетинг в Самарском государственном экономическом университете. Переехал из Самары в Москву. С конца 2024 года развиваю онлайн-продажи. Начинал менеджером маркетплейсов, затем руководил отделом продаж. В моём подчинении было четыре человека.</p>
 <p>Считаю, что будущее за онлайн-торговлей и ИИ. В блоге показываю, как разрабатываю биддер для Wildberries и получаю первые заказы для агентства. Делюсь цифрами и ошибками, о которых сам хотел бы узнать на старте.</p>
-<div class="actions"><a class="cta" href="https://t.me/itsivanych">Читать «Иваныча»</a><a class="textlink" href="https://t.me/novecheek">Написать @novecheek</a></div></div>
+<div class="actions"><a class="cta" href="https://t.me/itsivanych">Читать «Иваныча»</a><a class="textlink" href="https://t.me/novecheek">Обсудить автоматизацию в Telegram</a></div></div>
 </section>
 </main>
 <footer class="wrap foot"><a href="#top" class="logo"><img width="34" height="34" src="icon.svg" alt="">Иваныч</a>
