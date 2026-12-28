@@ -6,4 +6,4 @@
 
 На [личном сайте](https://ivanychmp.github.io/) показываю, как принимаю решения о рекламе, ассортименте и поставках. В [разделе об ИИ](https://ivanychmp.github.io/#ai) рассказываю про свой биддер для Wildberries, ИИ-агентов, работу с отзывами и запуск ИИ-агентства.
 
-[Кейсы](https://ivanychmp.github.io/#cases) · [Калькуляторы ДРР и цены клика](https://ivanychmp.github.io/#drr) · [Канал «Иваныч»](https://t.me/itsivanych) · [Написать мне](https://t.me/novecheek) · [Портфолио](https://freelance.tg/user/id1000005534)
+[Кейсы](https://ivanychmp.github.io/#cases) · [ДРР по выкупам](https://ivanychmp.github.io/drr/) · [Предельная цена клика](https://ivanychmp.github.io/cpc/) · [Канал «Иваныч»](https://t.me/itsivanych) · [Написать мне](https://t.me/novecheek) · [Портфолио](https://freelance.tg/user/id1000005534)
