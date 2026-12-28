@@ -4,145 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Калькулятор ДРР по выкупам для Ozon и Wildberries — Иваныч</title>
-<meta name="description" content="Сравните долю рекламных расходов по заказам и по выкупам на Ozon и Wildberries. Формула ДРР, пример с невыкупами и расчёт без регистрации.">
-<meta name="author" content="Иван Иванов">
-<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
-<meta name="theme-color" content="#f6f7fa">
-<link rel="canonical" href="https://ivanychmp.github.io/drr/">
-<link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../guides.css">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:url" content="https://ivanychmp.github.io/drr/">
-<meta property="og:site_name" content="Иваныч">
-<meta property="og:title" content="Калькулятор ДРР по выкупам для Ozon и Wildberries — Иваныч">
-<meta property="og:description" content="Сравните долю рекламных расходов по заказам и по выкупам на Ozon и Wildberries. Формула ДРР, пример с невыкупами и расчёт без регистрации.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://ivanychmp.github.io/drr/#page",
-      "url": "https://ivanychmp.github.io/drr/",
-      "name": "Калькулятор ДРР по выкупам для Ozon и Wildberries — Иваныч",
-      "description": "Сравните долю рекламных расходов по заказам и по выкупам на Ozon и Wildberries. Формула ДРР, пример с невыкупами и расчёт без регистрации.",
-      "inLanguage": "ru",
-      "dateModified": "2026-12-28",
-      "author": {
-        "@id": "https://ivanychmp.github.io/#ivan"
-      },
-      "isPartOf": {
-        "@id": "https://ivanychmp.github.io/#website"
-      },
-      "breadcrumb": {
-        "@id": "https://ivanychmp.github.io/drr/#crumbs"
-      },
-      "mainEntity": {
-        "@id": "https://ivanychmp.github.io/drr/#tool"
-      }
-    },
-    {
-      "@type": "WebApplication",
-      "@id": "https://ivanychmp.github.io/drr/#tool",
-      "name": "Калькулятор ДРР по выкупам",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
-      "inLanguage": "ru",
-      "url": "https://ivanychmp.github.io/drr/",
-      "isAccessibleForFree": true,
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "RUB"
-      },
-      "author": {
-        "@id": "https://ivanychmp.github.io/#ivan"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://ivanychmp.github.io/#website",
-      "name": "Иваныч",
-      "url": "https://ivanychmp.github.io/",
-      "inLanguage": "ru"
-    },
-    {
-      "@type": "Person",
-      "@id": "https://ivanychmp.github.io/#ivan",
-      "name": "Иван Иванов",
-      "alternateName": "Иваныч",
-      "url": "https://ivanychmp.github.io/"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://ivanychmp.github.io/drr/#crumbs",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Иваныч",
-          "item": "https://ivanychmp.github.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Калькулятор ДРР",
-          "item": "https://ivanychmp.github.io/drr/"
-        }
-      ]
+<link rel="canonical" href="https://ivanychmp.ru/drr/">
+<script>
+  (() => {
+    const target = new URL("https://ivanychmp.ru/drr/");
+    const query = new URLSearchParams(location.search);
+    for (const key of ["utm_source", "utm_medium", "utm_campaign"]) {
+      const value = query.get(key);
+      if (value && /^[a-zA-Zа-яА-ЯёЁ0-9_-]{1,64}$/.test(value)) target.searchParams.set(key, value);
     }
-  ]
-}
+    const anchors = ["detail", "example", "fill", "note", "orders", "result", "sales", "spend"];
+    if (anchors.includes(location.hash.slice(1))) target.hash = location.hash;
+    if (target.search || target.hash) location.replace(target.href);
+  })();
 </script>
-<script defer src="../guides.js"></script>
+<meta http-equiv="refresh" content="0; url=https://ivanychmp.ru/drr/">
+<style>
+  body { margin:0; padding:10vh 6vw; font: 1.125rem/1.5 system-ui,sans-serif; color:#122139; background:#f6f7fa }
+  main { max-width:36rem; margin:auto; border-top:5px solid #9ade31 }
+  h1 { font-size:clamp(1.6rem,6vw,2.6rem); line-height:1.15; letter-spacing:-.035em }
+  a { color:#1049c7; text-underline-offset:.18em; overflow-wrap:anywhere }
+</style>
 </head>
 <body>
-<header class="wrap"><a class="brand" href="../"><img src="../icon.svg" width="36" height="36" alt="">Иваныч</a>
-<nav aria-label="Инструменты"><a href="../drr/" aria-current="page">ДРР</a><a href="../cpc/" >Цена клика</a><a class="projects" href="../#ai">ИИ-проекты</a></nav>
-</header>
-<main class="wrap">
-<div class="hero">
-<div class="intro">
-<p class="marker">Ozon <span>+</span> Wildberries</p>
-<h1>Калькулятор<br><span>ДРР по выкупам</span></h1>
-<p class="summary">Какая доля выручки уходит на рекламу? Укажите расходы и сумму выкупов за вычетом возвратов. Добавьте сумму заказов, чтобы увидеть разницу.</p>
-<a class="jump" href="#example">Разобрать пример <span aria-hidden="true">↓</span></a>
-<p class="author">Автор — <a href="../#about">Иван Иванов</a></p>
-</div>
-<form data-tool="drr" aria-label="Калькулятор ДРР" novalidate>
-<div class="topline"><span>Расчёт</span><button type="reset">Вернуть пример</button></div>
-<div class="inputs"><label for="spend"><span>Расходы на рекламу</span><span class="entry"><input type="text" inputmode="decimal" autocomplete="off" id="spend" value="1 800" maxlength="16" required><span>₽</span></span></label><label for="sales"><span>Выручка по выкупам</span><span class="entry"><input type="text" inputmode="decimal" autocomplete="off" id="sales" value="6 000" maxlength="16" required><span>₽</span></span></label><label for="orders"><span>Сумма всех заказов <small>необязательно</small></span><span class="entry"><input type="text" inputmode="decimal" autocomplete="off" id="orders" value="10 000" maxlength="16" placeholder="Необязательно"><span>₽</span></span></label></div>
-<div class="results" aria-live="polite" aria-atomic="true">
-<div class="primary"><span>ДРР по выкупам</span><output id="result">30%</output></div>
-<div id="detail">ДРР по заказам — 18%. Разница — 12 п. п.</div>
-<div class="bar" aria-hidden="true"><div id="fill" style="width:30%"></div></div>
-<p id="note">Из каждых 100 ₽ выручки на рекламу ушло 30 ₽.</p>
-</div>
-<noscript>Для пересчёта включите JavaScript. Ниже есть пример с формулами.</noscript>
-</form>
-</div>
-<div class="chapter" id="example">
-<div><p class="marker">Учебный пример</p><h2>Почему 18% превращаются в 30%</h2></div>
-<div class="body"><p>Представьте, что на рекламу одной модели обуви ушло 1 800 ₽. Покупатели заказали пять пар по 2 000 ₽, но забрали только три. Итоговая выручка составила 6 000 ₽.</p>
-<h3>Как рассчитать ДРР</h3>
-<p>Разделите расходы на рекламу на выручку от тех же продаж и умножьте на 100%.</p>
-<dl><div><dt>По заказам</dt><dd>1 800 ÷ 10 000 × 100% = <b>18%</b></dd></div>
-<div><dt>По выкупам</dt><dd>1 800 ÷ 6 000 × 100% = <b>30%</b></dd></div></dl>
-<p>Реклама стоила столько же. Два невыкупа уменьшили выручку на 4 000 ₽, поэтому доля расходов выросла на 12 процентных пунктов. Чтобы понять, осталась ли прибыль, нужно ещё вычесть себестоимость, комиссии, логистику, возвраты и другие расходы.</p><a class="next" href="../cpc/">Посчитать предельную цену клика <span aria-hidden="true">→</span></a></div>
-</div>
-<section class="chapter">
-<h2>Частые вопросы</h2>
-<div class="answers"><details><summary>Какие суммы брать из отчётов Ozon и Wildberries?</summary><p>Для отдельной кампании берите её расходы и продажи, которые площадка связала с ней. Для оценки всего магазина сложите расходы на рекламу и выручку по всем товарам. Не смешивайте эти два расчёта. Используйте один период и одинаковый способ учёта скидок.</p></details>
-<details><summary>Что делать с возвратами и заказами в пути?</summary><p>Сопоставьте выкупы и возвраты с исходными заказами. Если возвраты уже вычтены из выручки, повторно вычитать их не нужно. Пока часть заказов в пути, результат предварительный. При нулевой выручке долю рассчитать нельзя.</p></details>
-<details><summary>Какая ДРР оставит нужную прибыль?</summary><p>Если с продажи за 2 000 ₽ на рекламу можно потратить 500 ₽ с учётом желаемой прибыли, предельная ДРР равна 500 ÷ 2 000 × 100% = 25%. При ДРР 30% на рекламу уходит на 100 ₽ больше с каждой продажи. У другого товара предел будет своим.</p></details>
-<details><summary>Куда отправляются мои цифры?</summary><p>Расчёт выполняется в браузере. Введённые суммы остаются на устройстве. Страница работает без регистрации и доступа к кабинету продавца.</p></details></div>
-</section>
-<aside>
-<div><h2>Как отслеживать ДРР по артикулам?</h2><p>Помогу связать рекламу, заказы и выкупы по артикулам Ozon или Wildberries. В личном Telegram можно обсудить, какие отчёты вы сейчас сводите вручную.</p></div>
-<a class="contact" href="https://t.me/novecheek">Написать Ивану <span aria-hidden="true">→</span></a>
-</aside>
+<main>
+  <h1>Калькулятор ДРР по выкупам</h1>
+  <p>Страница переехала. Если переход не сработал, откройте её по ссылке.</p>
+  <a href="https://ivanychmp.ru/drr/">https://ivanychmp.ru/drr/</a>
 </main>
-<footer class="wrap"><a class="brand" href="../"><img src="../icon.svg" width="36" height="36" alt="">Иваныч</a><div><a href="../#cases">Кейсы</a><a href="https://t.me/itsivanych">Блог</a><a href="../#about">Об авторе</a></div></footer>
 </body>
 </html>
