@@ -16,9 +16,11 @@
       const value = query.get(key);
       if (value && /^[a-zA-Zа-яА-ЯёЁ0-9_-]{1,64}$/.test(value)) target.searchParams.set(key, value);
     }
-    const anchors = ["about", "ai", "allowance", "buyout", "cases", "conversion", "ivan", "limit", "result", "sales", "spend", "top"];
+    const anchors = ["about", "allowance", "buyout", "conversion", "ivan", "limit", "result", "sales", "spend", "top"];
     if (location.hash === "#cpc") target.pathname = "/cpc/";
     else if (location.hash === "#drr") target.pathname = "/drr/";
+    else if (location.hash === "#ai") target.pathname = "/automation/";
+    else if (location.hash === "#cases") target.pathname = "/cases/";
     else if (anchors.includes(location.hash.slice(1))) target.hash = location.hash;
     if (target.pathname !== "/" || target.search || target.hash) location.replace(target.href);
   })();
